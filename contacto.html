@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Sabor & Brasa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Reset de estilos básicos */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #ffffff; /* Body en blanco */
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: #1a1a1a;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            color: #fff;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #c05c3b;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin-left: 20px;
+        }
+
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover, .nav-links a.active {
+            color: #c05c3b;
+        }
+
+        /* Header de Contacto */
+        .contact-header {
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: #fff;
+            padding: 180px 10% 80px;
+            text-align: center;
+        }
+
+        .contact-header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+        }
+
+        .contact-header p {
+            color: #c05c3b;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+        /* Contenido de Contacto */
+        .contact-container {
+            max-width: 1100px;
+            margin: 60px auto;
+            padding: 0 5%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .info-side h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+        }
+
+        .info-side p {
+            margin-bottom: 30px;
+            color: #666;
+        }
+
+        .contact-detail {
+            margin-bottom: 25px;
+        }
+
+        .contact-detail h4 {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            color: #c05c3b;
+            margin-bottom: 5px;
+        }
+
+        .contact-detail p {
+            color: #1a1a1a;
+            font-weight: 600;
+            margin-bottom: 0;
+        }
+
+        /* Formulario */
+        .contact-form {
+            background: #f9f9f9;
+            padding: 40px;
+            border-radius: 8px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .form-group input, 
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: 'Poppins', sans-serif;
+            outline: none;
+        }
+
+        .form-group input:focus, 
+        .form-group textarea:focus {
+            border-color: #c05c3b;
+        }
+
+        .btn-send {
+            background-color: #1a1a1a;
+            color: #fff;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 4px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+            width: 100%;
+        }
+
+        .btn-send:hover {
+            background-color: #c05c3b;
+        }
+
+        /* Footer */
+        .menu-footer {
+            text-align: center;
+            padding: 60px 40px;
+            background: #1a1a1a;
+            color: #888;
+            margin-top: 50px;
+        }
+
+        /* Responsive */
+        @media (max-width: 850px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">SABOR<span>&</span>BRASA</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="menu.html">Menú</a></li>
+                <li><a href="reservas.html">Reservas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="contact-header">
+        <h1>Ponte en Contacto</h1>
+        <p>Estamos aquí para escucharte</p>
+    </section>
+
+    <main class="contact-container">
+        
+        <div class="info-side">
+            <h2>Hablemos</h2>
+            <p>¿Tienes alguna duda sobre nuestros eventos privados, sugerencias o simplemente quieres saludarnos? Escríbenos.</p>
+            
+            <div class="contact-detail">
+                <h4>Ubicación</h4>
+                <p>Calle Fuego 456, Ciudad Gourmet, CP 12345</p>
+            </div>
+
+            <div class="contact-detail">
+                <h4>Teléfono</h4>
+                <p>+1 234 567 890</p>
+            </div>
+
+            <div class="contact-detail">
+                <h4>Correo Electrónico</h4>
+                <p>info@saborybrasa.com</p>
+            </div>
+
+            <div class="contact-detail">
+                <h4>Horarios de Atención</h4>
+                <p>Martes a Sábado: 13:00 - 23:00</p>
+                <p>Domingos: 13:00 - 18:00</p>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <form action="https://formspree.io/f/xdaynzdk" method="POST">
+    <div class="form-group">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+    </div>
+    
+    <div class="form-group">
+        <label for="email">Correo Electrónico</label>
+        <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+    </div>
+
+    <div class="form-group">
+        <label for="asunto">Asunto</label>
+        <input type="text" id="asunto" name="asunto" placeholder="Motivo de tu mensaje">
+    </div>
+
+    <div class="form-group">
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="5" placeholder="¿En qué podemos ayudarte?"></textarea>
+    </div>
+
+    <button type="submit" class="btn-send">Enviar Mensaje</button>
+</form>
+        </div>
+
+    </main>
+
+    <footer class="menu-footer">
+        <p> 2026 Sabor & Brasa. Todos los derechos reservados.</p>
+        <p>Síguenos en nuestras redes sociales para estar al día de nuestras novedades.</p>
+    </footer>
+
+</body>
+</html>

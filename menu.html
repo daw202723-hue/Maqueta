@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú | Sabor & Brasa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Reset de estilos básicos */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        /* Navbar corregida */
+        .navbar {
+            background-color: #1a1a1a;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            color: #fff;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #c05c3b;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin-left: 20px;
+        }
+
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover, .nav-links a.active {
+            color: #c05c3b;
+        }
+
+        /* Header del Menú */
+        .menu-header {
+            background: linear-gradient(rgba(0,0,0.5,0.7), rgba(0,0,0.5,0.7)), url("menu2.webp");
+            background-size: cover;
+            background-position: center;
+            color: #fff;
+            padding: 180px 10% 80px;
+            text-align: center;
+        }
+
+        .menu-header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+        }
+
+        .menu-header p {
+            color: #c05c3b;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+        /* Contenedor del Menú */
+        .menu-container {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 0 5%;
+        }
+
+        .category-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            color: #1a1a1a;
+            text-align: center;
+            margin: 60px 0 40px;
+        }
+
+        .category-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background: #c05c3b;
+            margin: 15px auto;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 25px;
+            transition: 0.3s;
+        }
+
+        .item-info {
+            flex: 1;
+        }
+
+        .item-info h3 {
+            font-size: 1.25rem;
+            color: #222;
+            margin-bottom: 5px;
+        }
+
+        .item-info p {
+            font-size: 0.9rem;
+            color: #666;
+            font-style: italic;
+        }
+
+        /* Puntos decorativos entre nombre y precio */
+        .dots {
+            flex: 1;
+            border-bottom: 1px dotted #ccc;
+            margin: 0 15px;
+            height: 1.2rem;
+        }
+
+        .item-price {
+            font-weight: 600;
+            color: #c05c3b;
+            font-size: 1.2rem;
+        }
+
+        .menu-footer {
+            text-align: center;
+            padding: 60px 40px;
+            background: #1a1a1a;
+            color: #888;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">SABOR<span>&</span>BRASA</div>
+        <nav>
+             <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="menu.html">Menú</a></li>
+                <li><a href="reservas.html">Reservas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="menu-header">
+        <h1>Nuestra Carta</h1>
+        <p>Experiencia de Fuego y Tradición</p>
+    </section>
+
+    <main class="menu-container">
+        
+        <div class="menu-category">
+            <h2 class="category-title">Para Compartir</h2>
+            
+            <div class="menu-item">
+                <div class="item-info">
+                    <h3>Provoleta Ahumada</h3>
+                    <p>Queso fundido a la leña con orégano fresco y tomates secos.</p>
+                </div>
+                <div class="dots"></div>
+                <span class="item-price">$14</span>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-info">
+                    <h3>Empanadas Criollas</h3>
+                    <p>Rellenas de carne cortada a cuchillo, aceitunas y huevo.</p>
+                </div>
+                <div class="dots"></div>
+                <span class="item-price">$12</span>
+            </div>
+        </div>
+
+        <div class="menu-category">
+            <h2 class="category-title">De la Brasa</h2>
+            
+            <div class="menu-item">
+                <div class="item-info">
+                    <h3>Ojo de Bife (400g)</h3>
+                    <p>Corte tierno con infiltración de grasa justa, madurado 21 días.</p>
+                </div>
+                <div class="dots"></div>
+                <span class="item-price">$32</span>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-info">
+                    <h3>Costillar de Cordero</h3>
+                    <p>Cocción lenta con costra de hierbas y reducción de vino tinto.</p>
+                </div>
+                <div class="dots"></div>
+                <span class="item-price">$28</span>
+            </div>
+        </div>
+
+        <div class="menu-category">
+            <h2 class="category-title">Final Dulce</h2>
+            
+            <div class="menu-item">
+                <div class="item-info">
+                    <h3>Volcán de Chocolate</h3>
+                    <p>Corazón fundido de cacao al 70% con helado de crema americana.</p>
+                </div>
+                <div class="dots"></div>
+                <span class="item-price">$10</span>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-info">
+                    <h3>Flan Casero</h3>
+                    <p>Con dulce de leche artesanal y crema montada.</p>
+                </div>
+                <div class="dots"></div>
+                <span class="item-price">$8</span>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="menu-footer">
+        <p>&copy; 2026 Sabor & Brasa. Todos los precios están en USD.</p>
+        <p>Por favor, informe a su camarero sobre cualquier alergia alimentaria.</p>
+    </footer>
+
+</body>
+</html>
